@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+	<!-- Target framework and C# features -->
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+		<!-- Nullable reference types enabled -->
+		<Nullable>enable</Nullable>
+		<!-- Implicit using directives to reduce boilerplate -->
+		<ImplicitUsings>enable</ImplicitUsings>
+		<!-- User Secret Keys -->
+		<UserSecretsId>WeatherCheck-Api-Secrets</UserSecretsId>
+	</PropertyGroup>
+
+	<!-- External package dependencies used by the app -->
+	<ItemGroup>
+		<!-- Provides IHttpClientFactory helpers -->
+		<PackageReference Include="Microsoft.Extensions.Http" Version="8.0.0" />
+		<!-- Swagger / OpenAPI tooling for API documentation -->
+		<PackageReference Include="Swashbuckle.AspNetCore" Version="9.0.6" />
+		<!-- System.Text.Json explicitly referenced (runtime in net8, but pinned here) -->
+		<PackageReference Include="System.Text.Json" Version="8.0.5" />
+	</ItemGroup>
+
+</Project>
